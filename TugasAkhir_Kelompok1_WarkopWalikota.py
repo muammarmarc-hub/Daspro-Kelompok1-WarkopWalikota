@@ -52,3 +52,14 @@ def raditya_proses_pesanan():
             jumlah = [0, 0, 0, 0]
 
     return jumlah
+
+
+# Jamal - 256250131
+def jamal_hitung_diskon_biaya(j_subtotal, j_jumlah):
+    diskon = 0
+    if j_subtotal > 50000:
+        diskon = j_subtotal * 10 // 100
+    biaya = 2000
+    if j_jumlah[0] > 2:
+        biaya = 0
+    return [diskon, biaya]
