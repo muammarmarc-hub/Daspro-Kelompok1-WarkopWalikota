@@ -14,9 +14,7 @@ nama_file = "laporan_warkop_walikota.txt"
 
 # Raditya - 256250128
 def raditya_proses_pesanan():
-   
     jumlah = [0, 0, 0, 0]
-
     while True:
         print("\n===== MENU WARKOP WALIKOTA =====")
         for i in range(len(nama_menu)):
@@ -62,9 +60,9 @@ def jamal_hitung_diskon_biaya(j_subtotal, j_jumlah):
     if j_jumlah[0] > 2:
         biaya = 0
     return [diskon, biaya]
-   
+
+# Moh.Safi'i - 246250092
 def Moh_safi_i_cek_voucher(kode, pelanggan):
-   
     digit_akhir_nim = 8
     kode = kode.upper()
     tiga_huruf = pelanggan[0:3].upper()
