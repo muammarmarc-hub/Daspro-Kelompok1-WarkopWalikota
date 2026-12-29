@@ -62,3 +62,24 @@ def jamal_hitung_diskon_biaya(j_subtotal, j_jumlah):
     if j_jumlah[0] > 2:
         biaya = 0
     return [diskon, biaya]
+   
+def Moh_safi_i_cek_voucher(kode, pelanggan):
+   
+    digit_akhir_nim = 8
+    kode = kode.upper()
+    tiga_huruf = pelanggan[0:3].upper()
+
+    if len(kode) != 8:
+        return False
+    elif len(tiga_huruf) != 3:
+        return False
+    elif kode[0:3] != tiga_huruf:
+        return False
+    elif kode[3:6] != "000":
+        return False
+    elif not kode[6:8].isdecimal():
+        return False
+    elif int(kode[6]) + int(kode[7]) != digit_akhir_nim:
+        return False
+    else:
+        return True
