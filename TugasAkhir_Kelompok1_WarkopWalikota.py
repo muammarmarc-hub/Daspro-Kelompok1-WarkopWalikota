@@ -53,7 +53,6 @@ def raditya_proses_pesanan():
 
     return jumlah
 
-
 # Jamal - 256250131
 def jamal_hitung_diskon_biaya(j_subtotal, j_jumlah):
     diskon = 0
